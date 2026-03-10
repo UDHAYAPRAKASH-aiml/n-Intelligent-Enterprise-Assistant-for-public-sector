@@ -1,4 +1,4 @@
-# 🤖 Public Sector AI Assistant: Deep Learning Chatbot
+#  Public Sector AI Assistant: Deep Learning Chatbot
 
 ## Project Overview
 
